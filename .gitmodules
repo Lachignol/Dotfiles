@@ -1,0 +1,3 @@
+[submodule "my-nvim"]
+	path = my-nvim
+	url = https://github.com/Lachignol/my-nvim
