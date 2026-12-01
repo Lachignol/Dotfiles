@@ -62,7 +62,7 @@ Utiliser Stow pour créer les liens des configurations souhaitées :
 bash
 
 ```bash
-stow my-nvim
+stow nvim
 stow tmux
 stow zsh
 ```
@@ -75,7 +75,7 @@ Chaque commande crée les liens symboliques correspondants dans le répertoire p
 
 Les submodules permettent d'intégrer un dépôt Git dans un autre tout en conservant leur indépendance et leurs historiques respectifs.
 
-**Exemple :** le dépôt `my-nvim` est intégré dans `Dotfiles`, mais conserve son propre dépôt GitHub.
+**Exemple :** le dépôt `nvim` est intégré dans `Dotfiles`, mais conserve son propre dépôt GitHub.
 
 ### 1\. Ajouter un submodule
 
@@ -87,12 +87,12 @@ bash
 git submodule add URL_DU_DEPOT NOM_DU_DOSSIER
 ```
 
-Exemple avec `my-nvim` :
+Exemple avec `nvim` :
 
 bash
 
 ```bash
-git submodule add https://github.com/Lachignol/my-nvim my-nvim
+git submodule add https://github.com/Lachignol/nvim nvim
 ```
 
 ### 2\. Modifier un submodule
@@ -102,13 +102,13 @@ Entrer dans le dossier du submodule, puis effectuer ses modifications :
 bash
 
 ```bash
-cd my-nvim
+cd nvim
 git add .
 git commit -m "Update my-nvim"
 git push
 ```
 
-Les modifications sont maintenant envoyées sur le dépôt GitHub de `my-nvim`.
+Les modifications sont maintenant envoyées sur le dépôt GitHub de `nvim`.
 
 ### 3\. Mettre à jour la référence dans Dotfiles
 
@@ -118,12 +118,12 @@ bash
 
 ```bash
 cd ..
-git add my-nvim
+git add nvim
 git commit -m "Update my-nvim submodule reference"
 git push
 ```
 
-Dotfiles enregistre ainsi la nouvelle version de `my-nvim`.
+Dotfiles enregistre ainsi la nouvelle version de `nvim`.
 
 ### 4\. Récupérer les modifications
 
@@ -172,4 +172,4 @@ git submodule status
 - **Commit / Push dans Dotfiles :** enregistre la nouvelle référence du submodule.
 - **Pull dans Dotfiles :** récupère le commit du submodule référencé par le dépôt principal.
 
-La même méthode s'applique à tous les submodules : il suffit de remplacer `my-nvim` par le nom du dossier concerné et son URL par celle du dépôt souhaité.
+La même méthode s'applique à tous les submodules : il suffit de remplacer `nvim` par le nom du dossier concerné et son URL par celle du dépôt souhaité.
