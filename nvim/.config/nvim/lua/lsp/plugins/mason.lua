@@ -17,6 +17,7 @@ require("mason-tool-installer").setup({
 		"html-lsp",
 		"typescript-language-server",
 		"clangd",
+		"rust_analyzer",
 		-- "tinymist",
 		-- "gopls",
 		-- a l'ecole 42 :MasonInstall gopls@v0.21.1
@@ -36,6 +37,7 @@ require("mason-lspconfig").setup({
 		"html",
 		"ts_ls",
 		"clangd",
+		"rust_analyzer",
 		-- "tinymist",
 		-- "gopls",
 	},

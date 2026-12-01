@@ -10,6 +10,8 @@ vim.pack.add({
 	{ src = "https://github.com/m4xshen/hardtime.nvim" },
 	{ src = "https://github.com/akinsho/git-conflict.nvim" },
 	{ src = "https://github.com/nvim-tree/nvim-tree.lua" },
+	{ src = "https://github.com/sindrets/diffview.nvim" },
+	{ src = "https://github.com/lewis6991/gitsigns.nvim" },
 	{ src = "https://github.com/barrett-ruth/live-server.nvim" },
 	{ src = "https://github.com/windwp/nvim-autopairs" },
 	{ src = "https://github.com/tris203/precognition.nvim" },
@@ -26,7 +28,6 @@ vim.pack.add({
 	{ src = "https://github.com/nvim-mini/mini.extra" },
 	{ src = "https://github.com/dimtion/guttermarks.nvim" },
 	{ src = "https://github.com/MeanderingProgrammer/render-markdown.nvim" },
-	{ src = "https://github.com/f-person/git-blame.nvim" },
 	{ src = "https://github.com/christoomey/vim-tmux-navigator" },
 	{ src = "https://github.com/echasnovski/mini.surround" },
 
@@ -36,7 +37,7 @@ vim.pack.add({
 	-- { src = "https://github.com/nvim-mini/mini.test" },
 
 	-- Decommenter pour typst
-	-- { src = "https://github.com/chomosuke/typst-preview.nvim" },
+	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
 
 	-- Decommenter pour dactilo
 	-- { src = "https://github.com/nvzone/typr" },
@@ -54,9 +55,9 @@ vim.pack.add({
 })
 
 
+
 -- Active plugin natif et leur config
 require("plugins.plugin_configs.undotree")
-
 -- Charger config plugins une fois installés
 require("plugins.plugin_configs.oil")
 require("plugins.plugin_configs.zen")
@@ -77,7 +78,8 @@ require("plugins.plugin_configs.nvim-tree")
 require("plugins.plugin_configs.mini_pick")
 require("plugins.plugin_configs.mini_extra")
 require("plugins.plugin_configs.render-markdown")
-require("plugins.plugin_configs.git-blame")
+require("plugins.plugin_configs.gitsigns")
+require("plugins.plugin_configs.diffview")
 require("plugins.plugin_configs.mini_surround")
 require("plugins.plugin_configs.time-bomb")
 require("plugins.plugin_configs.tmux")
@@ -93,7 +95,7 @@ require("plugins.plugin_configs.tmux")
 -- require("plugins.plugin_configs.typr")
 
 -- Decommenter pour typst (language comme markdown et latex)
--- require("plugins.plugin_configs.typst-preview")
+require("plugins.plugin_configs.typst-preview")
 
 
 -- require("plugins.plugin_configs.boilerplate")

@@ -1,4 +1,5 @@
 require "oil".setup({
+	-- default_file_explorer = false,
 	float = {
 		-- Padding around the floating window
 		padding = 4,
