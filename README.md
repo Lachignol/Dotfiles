@@ -13,6 +13,12 @@ cd ~
 git clone --recurse-submodules URL_DU_DEPOT
 ```
 
+Ici 
+```bash
+cd ~
+git clone --recurse-submodules https://github.com/Lachignol/Dotfiles
+```
+
 ### 2\. Installer GNU Stow
 
 Installer [GNU Stow](<https://www.gnu.org/software/stow/>) pour créer les liens symboliques de configuration.
